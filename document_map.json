@@ -1009,8 +1009,8 @@
     {
       "type": "MSDS",
       "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=125",
-      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-2000/%EB%82%B4%ED%95%9C%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-2000.pdf",
-      "filename": "내한몰그린 M-2000.pdf"
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-2000/%EB%82%B4%ED%95%9C%EB%AA%B0%EA%B7%B8%EB%A6%B0%202000%20MSDS.pdf",
+      "filename": "내한몰그린 2000 MSDS.pdf"
     },
     {
       "type": "기술자료",
@@ -1047,8 +1047,8 @@
     {
       "type": "MSDS",
       "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=126",
-      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-3000/%EB%82%B4%ED%95%9C%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-3000.pdf",
-      "filename": "내한몰그린 M-3000.pdf"
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-3000/%EB%82%B4%ED%95%9C%EB%AA%B0%EA%B7%B8%EB%A6%B0%203000%20MSDS.pdf",
+      "filename": "내한몰그린 3000 MSDS.pdf"
     },
     {
       "type": "기술자료",
@@ -1745,8 +1745,8 @@
     {
       "type": "MSDS",
       "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=104",
-      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EC%97%90%EC%BD%94%ED%95%98%EB%93%9C%EB%84%88/%EC%8C%8D%EA%B3%B0%EC%97%90%EC%BD%94%ED%95%98%EB%93%9C%EB%84%88.pdf",
-      "filename": "쌍곰에코하드너.pdf"
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EC%97%90%EC%BD%94%ED%95%98%EB%93%9C%EB%84%88/%EC%8C%8D%EA%B3%B0%EC%97%90%EC%BD%94%ED%95%98%EB%93%9C%EB%84%88%20MSDS.pdf",
+      "filename": "쌍곰에코하드너 MSDS.pdf"
     },
     {
       "type": "기술자료",
@@ -3113,8 +3113,8 @@
     {
       "type": "MSDS",
       "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=547",
-      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%ED%8D%BC%ED%8E%99%ED%8A%B8%EC%97%90%ED%8F%AD%EC%8B%9C/MSDS%20-%20%ED%8D%BC%ED%8E%99%ED%8A%B8%EC%97%90%ED%8F%AD%EC%8B%9C%20%28%EA%B2%BD%ED%99%94%EC%A0%9C%29.pdf",
-      "filename": "MSDS - 퍼펙트에폭시 (경화제).pdf"
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%ED%8D%BC%ED%8E%99%ED%8A%B8%EC%97%90%ED%8F%AD%EC%8B%9C/%ED%8D%BC%ED%8E%99%ED%8A%B8%20%EC%97%90%ED%8F%AD%EC%8B%9C%20%28%EA%B2%BD%ED%99%94%EC%A0%9C%29%2826.11.20%29.pdf",
+      "filename": "퍼펙트 에폭시 (경화제)(26.11.20).pdf"
     }
   ]
 }
