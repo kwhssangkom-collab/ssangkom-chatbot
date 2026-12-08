@@ -1071,8 +1071,8 @@
     {
       "type": "시험성적서",
       "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=310",
-      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-3000/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9C%20-%20%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-3000%20%282026%29.pdf",
-      "filename": "시험성적서 - 몰그린 M-3000 (2026).pdf"
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EB%AA%B0%EA%B7%B8%EB%A6%B0%20M-3000/%EC%8B%9C%ED%97%98%EC%84%B1%EC%A0%81%EC%84%9C-%EB%AA%B0%EA%B7%B8%EB%A6%B0M-3000%282026.10.20%29.pdf",
+      "filename": "시험성적서-몰그린M-3000(2026.10.20).pdf"
     },
     {
       "type": "MSDS",
@@ -1901,8 +1901,8 @@
     {
       "type": "MSDS",
       "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=84",
-      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EC%88%98%EC%84%B1%20%EB%AA%A9%EA%B3%B5%EC%9A%A9%20%EB%B3%B8%EB%93%9C%20701/MSDS%20SK-P-110%28701%29.pdf",
-      "filename": "MSDS SK-P-110(701).pdf"
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EC%88%98%EC%84%B1%20%EB%AA%A9%EA%B3%B5%EC%9A%A9%20%EB%B3%B8%EB%93%9C%20701/701%20MSDS.pdf",
+      "filename": "701 MSDS.pdf"
     },
     {
       "type": "기술자료",
