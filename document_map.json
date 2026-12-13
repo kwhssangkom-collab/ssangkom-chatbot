@@ -1169,8 +1169,8 @@
     {
       "type": "MSDS",
       "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=396",
-      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EA%B8%89%EA%B2%B0%EB%B0%94%EB%A5%B4%EB%8B%A4/%EC%9E%91%EC%97%85%EA%B3%B5%EC%A0%95%EB%B3%84%20%EA%B4%80%EB%A6%AC%EC%9A%94%EB%A0%B9_%28%EC%A3%BC%29%EC%8C%8D%EA%B3%B0%20%20%EA%B8%89%EA%B2%B0%EB%B0%94%EB%A5%B4%EB%8B%A4.pdf",
-      "filename": "작업공정별 관리요령_(주)쌍곰  급결바르다.pdf"
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EA%B8%89%EA%B2%B0%EB%B0%94%EB%A5%B4%EB%8B%A4/%EA%B8%89%EA%B2%B0%EB%B0%94%EB%A5%B4%EB%8B%A4%20%ED%98%84%EC%9E%A5%EC%9A%A9MSDS.pdf",
+      "filename": "급결바르다 현장용MSDS.pdf"
     }
   ],
   "수성레인씰": [
@@ -1245,8 +1245,8 @@
     {
       "type": "성과대비표",
       "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=432",
-      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EC%96%BC%EC%A7%80%EB%A7%88/%EC%84%B1%EA%B3%BC%EB%8C%80%EB%B9%84%ED%91%9C%20-%20%EC%96%BC%EC%A7%80%EB%A7%88%20%282026%29.pdf",
-      "filename": "성과대비표 - 얼지마 (2026).pdf"
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EC%96%BC%EC%A7%80%EB%A7%88/2026%20%EC%96%BC%EC%A7%80%EB%A7%88%20%EC%84%B1%EA%B3%BC%EB%8C%80%EB%B9%84%ED%91%9C.pdf",
+      "filename": "2026 얼지마 성과대비표.pdf"
     }
   ],
   "드라이픽스Ⅰ난방용": [
