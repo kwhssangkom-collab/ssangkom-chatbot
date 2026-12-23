@@ -3140,5 +3140,19 @@
       "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%ED%8D%BC%ED%8E%99%ED%8A%B8%EC%97%90%ED%8F%AD%EC%8B%9C/%ED%8D%BC%ED%8E%99%ED%8A%B8%EC%97%90%ED%8F%AD%EC%8B%9C%20%EC%84%B1%EA%B3%BC%EB%8C%80%EB%B9%84%ED%91%9C.pdf",
       "filename": "퍼펙트에폭시 성과대비표.pdf"
     }
+  ],
+  "초속경보수몰탈": [
+    {
+      "type": "MSDS",
+      "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=563",
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EC%B4%88%EC%86%8D%EA%B2%BD%EB%B3%B4%EC%88%98%EB%AA%B0%ED%83%88/%EC%B4%88%EC%86%8D%EA%B2%BD%EB%B3%B4%EC%88%98%EB%AA%B0%ED%83%88%20MSDS.pdf",
+      "filename": "초속경보수몰탈 MSDS.pdf"
+    },
+    {
+      "type": "기술자료",
+      "url": "https://ssangkom.co.kr/description/download_dispatch.php?d=564",
+      "github_url": "https://raw.githubusercontent.com/kwhssangkom-collab/ssangkom-chatbot/master/product-docs/%EC%B4%88%EC%86%8D%EA%B2%BD%EB%B3%B4%EC%88%98%EB%AA%B0%ED%83%88/%EC%B4%88%EC%86%8D%EA%B2%BD%EB%B3%B4%EC%88%98%EB%AA%B0%ED%83%88%20%EA%B8%B0%EC%88%A0%EC%9E%90%EB%A3%8C.pdf",
+      "filename": "초속경보수몰탈 기술자료.pdf"
+    }
   ]
 }
